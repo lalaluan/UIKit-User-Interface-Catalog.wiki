@@ -65,7 +65,7 @@ UIKit中的视图，都是基类UIView的子类。例如，UIKit中有专门用�
 	.	            setMinimumTrackTintColor：[UIColor greenColor]];
 		   
 
-注意
+> 注意
 你不能使用UIView的tintColor属性的外观代理。有关使用tintColor的详细信息，请参阅tintColor。
 
 ####色调颜色
