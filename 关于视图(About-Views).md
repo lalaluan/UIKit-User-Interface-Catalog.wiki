@@ -10,7 +10,7 @@
 		在app的各个界面间切换 
 #### 实现
 
-视图继承了UIView类，详细内容在UIView Class Reference中。
+视图继承了[UIView](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIView_Class/index.html#//apple_ref/occ/cl/UIView)类，详细内容在[UIView Class Reference](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIView_Class/index.html#//apple_ref/doc/uid/TP40006816)中。
 
 ####配置
 
