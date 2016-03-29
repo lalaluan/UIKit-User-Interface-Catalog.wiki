@@ -17,7 +17,7 @@
 
 
 
-
+<br>
 ###视图内容
 
 UIKit中的视图，都是基类UIView的子类。例如，UIKit中有专门用于呈现图像，文本，以及其他类型的内容的视图。如果预定义的视图不能满足你的需求，也可以定义自定义视图，你可以自己定义视图的绘制以及事件处理方式。
@@ -25,7 +25,7 @@ UIKit中的视图，都是基类UIView的子类。例如，UIKit中有专门用�
 标签（标签）域是一个整数，你可以用它来区分开app中的不同视图对象。
 
 
-
+<br>
 ###视图的行为
 
 默认情况下，用户交互启用（userInteractionEnabled）选项被选中，这意味着，用户事件-诸如触摸和键盘敲击－能被正确地传递到视图。当该复选框未被选中，对该视图进行操作的事件将被忽略，并会从事件队列中被删除。
@@ -41,6 +41,7 @@ UIKit中的视图，都是基类UIView的子类。例如，UIKit中有专门用�
 		选中剪辑子视图（clipsToBounds）复选框会导致子视图超出视图的边界的部分被裁剪。如果未选中，其子视图帧超出视图的可视范围不被裁剪。 
 		如果自动调整子视图（autoresizesSubviews）复选框被选中，当视图的边界发生变化时，视图会自动调整子视图的大小。
 
+<br>
 ###视图外观
 
 ####背景颜色和Alpha
@@ -79,7 +80,7 @@ tintColor属性可以简单快捷地为你的app中的视图设置理想的颜�
 	.	* UIImage *myImage = [UIImage imageNamed：@“myImageFile.png”];
 	.	myImage = [myImage imageWithRenderingMode：UIImageRenderingModeAlwaysTemplate];
 
-
+<br>
 ###使用视图的自动布局功能
 
 自动布局系统允许您为户界面元素设置布局约束,比如视图和控制。约束表示的用户界面元素之间的关系。您可以选择某个元素或者元素组，然后在Interface Builder右下角的菜单中选择选项来创建自动布局约束。
@@ -87,44 +88,18 @@ tintColor属性可以简单快捷地为你的app中的视图设置理想的颜�
 
 ![](https://github.com/lalaluan/UIKit-User-Interface-Catalog/blob/master/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202016-03-29%20%E4%B8%8A%E5%8D%8811.31.16.png)
 
-约束名
-目的
-Width
-Height
-设置一个元件的宽度或高度。
-Horizontal Spacing
-Vertical Spacing
-设置两个元件之间的水平或垂直间隔。
-Leading Space to Superview
-Trailing Space to Superview
-Top Space to Superview
-Bottom Space to Superview
-设置一个元件到它的容器视图的左右上下的距离。
-Widths Equally
-Heights Equally
-设置某几个宽度、高度彼此相等的元件的宽度或高度。
-Left Edges
-Right Edges
-Top Edges
-Bottom Edges
-对齐某几个元件的左，右，上，下边缘。
-Horizontal Centers
-Vertical Centers
-Baselines
-根据它们的水平 中心，垂直中心或底部基线对齐的两个或更多个元件。需要注意的是基线与底部边缘不同。某些元件的这些值可能不被定义。
-Horizontal Center in Container
-Vertical Center in Container
-将元件的横向或纵向中心基线与容器视图的横向或纵向中心基线对齐。
 
 固定约束中的常量（constant）属性（除了宽度/高度）可能是相对于关系（relation）属性而言的。这意味着，你可以让某个约束是大于等于或小于等于某个数值的。
 
 
 欲了解更多信息，请参阅Auto Layout Guide。
 
+<br>
 ###更好地使用视图
 为了对某个元件有更多的了解，选择故事板(storyboard)中的相应对象，然后打开身份监测器(Identity inspector)中的辅助部分。
 欲了解更多信息，请参阅Accessibility Programming Guide for iOS。
 
+<br>
 ###调试视图
 当你在调试与视图有关的问题时，注意这个常见的错误：
 在设置不透明度时产生了冲突。如果你的视图有一个小于1.0的alpha数值，你不应该将它的不透明(opaque)属性设置为YES。
