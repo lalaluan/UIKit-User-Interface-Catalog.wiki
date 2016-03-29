@@ -2,6 +2,7 @@
 
 视图是构建用户界面的基础。通常不会仅通过使用一个视图来显示你的内容，你更有可能使用多个视图，从简单的按钮和文本标签，到更复杂的视图如表视图、选择器视图和滚动条视图。每个视图都与用户交互有关，。通过在视图上再建立视图，你会得到一个视图层次结构。
 
+![](https://github.com/lalaluan/UIKit-User-Interface-Catalog/blob/master/%E5%9B%BE%E7%89%87/windowlayers_world_clock_2x.png)
 
 #### 目的
     视图允许用户：
@@ -15,6 +16,7 @@
 
 在Interface Builder中对视图进行配置，可以在属性检查器中找到视图的配置部分。一些配置无法通过属性检查器进行，所以你必须通过编写代码实现。您也可以通过编程设置其他配置。
 
+![](https://github.com/lalaluan/UIKit-User-Interface-Catalog/blob/master/%E5%9B%BE%E7%89%87/uiview_attributes_inspector_plain_2x.png)
 
 
 <br>
@@ -24,6 +26,7 @@ UIKit中的视图，都是基类UIView的子类。例如，UIKit中有专门用�
 在一个视图的边界发生变化时，可以使用模式（contentMode）确定视图中内容的排布方式。此属性经常被用来实现可调整大小的控制。你可以使用这个属性来指定内容的缩放或将内容固定在视图中的特定点上，而不需要每次在边界改变时重新对这些内容进行绘制。
 标签（标签）域是一个整数，你可以用它来区分开app中的不同视图对象。
 
+![](https://github.com/lalaluan/UIKit-User-Interface-Catalog/blob/master/%E5%9B%BE%E7%89%87/uiview_attributes_inspector_group-layout_tagging.png)
 
 <br>
 ###视图的行为
